@@ -1,7 +1,7 @@
-Search Blogs
 
-[AWS Architecture Blog](https://aws.amazon.com/blogs/architecture/)
-Compute Abstractions on AWS: A Visual Story
+
+## [AWS Architecture Blog](https://aws.amazon.com/blogs/architecture/)
+# Compute Abstractions on AWS: A Visual Story
 by Massimo Re Ferre | on 06 SEP 2018 | in [Amazon EC2 Bare Metal](https://aws.amazon.com/blogs/architecture/category/compute/amazon-ec2-bare-metal/), [Amazon Elastic Container Service](https://aws.amazon.com/blogs/architecture/category/compute/amazon-elastic-container-service/), [Amazon Elastic Kubernetes Service](https://aws.amazon.com/blogs/architecture/category/compute/amazon-kubernetes-service/), [Amazon Lightsail](https://aws.amazon.com/blogs/architecture/category/compute/amazon-lightsail/), [Architecture](https://aws.amazon.com/blogs/architecture/category/architecture/), [AWS Fargate](https://aws.amazon.com/blogs/architecture/category/compute/aws-fargate/), [Compute](https://aws.amazon.com/blogs/architecture/category/compute/) | [Permalink](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/) | [ Share](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/#)
 When I joined AWS last year, I wanted to find a way to explain, in the easiest way possible, all the options it offers to users from a compute perspective. There are many ways to peel this onion, but I want to share a “visual story” that I have created.
 
@@ -103,4 +103,3 @@ We covered the spectrum of abstraction levels available on AWS and how AWS custo
 
 In general, customers tend to use higher-level services to get out of the business of managing non-differentiating activities. For example, I recently talked to a customer interested in using Fargate. The trigger there was the fact that [Fargate is ISO, PCI, SOC and HIPAA compliant](https://aws.amazon.com/about-aws/whats-new/2018/03/aws-fargate-supports-container-workloads-regulated-by-iso-pci-soc-and-hipaa/), which was a huge time and money saver for them because it’s easier to point to an AWS document during an audit than having to architect and document for compliance the configuration of a DIY containers data plane.
 
-As a recap, here’s our visual story with all the abstractions available:
